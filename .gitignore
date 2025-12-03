@@ -1,0 +1,174 @@
+# ============================================
+# ChatFlow .gitignore
+# ============================================
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+out/
+*.tsbuildinfo
+
+# ============================================
+# ENVIRONMENT VARIABLES - CRITICAL
+# Never commit .env files containing secrets
+# ============================================
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+*.local
+*.local.*
+.env.production
+.env.development
+.env.test
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage/
+*.lcov
+.nyc_output/
+
+# IDE and editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+
+# ============================================
+# User uploaded files - NEVER commit
+# ============================================
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Docker
+docker-compose.override.yml
+.docker/
+postgres_data/
+postgres_data_dev/
+
+# Database
+*.sql.backup
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing
+.jest/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ============================================
+# Development documentation (removed)
+# ============================================
+AI_INTEGRATION_COMPLETE.md
+APPLICATION_READY.md
+APPLICATION_STATUS.md
+COMPLETE_SETUP_GUIDE.md
+FLOW_COMPLETE.md
+HOW_TO_SET_OPENAI_KEY.md
+IMPLEMENTATION_COMPLETE.md
+IMPLEMENTATION_PLAN.md
+IMPLEMENTATION_STATUS.md
+IMPLEMENTATION_SUMMARY.md
+LANGSMITH_SETUP.md
+MEMORY_FIX.md
+MIGRATION_TO_LOCAL_DB.md
+MIGRATION_TO_PINECONE.md
+PINECONE_SETUP.md
+QUICK_FIX.md
+QUICK_SETUP_AI.md
+QUICK_START.md
+README_LOCAL_DB.md
+RUNNING_STATUS.md
+SET_OPENAI_KEY.md
+SETUP_COMPLETE.md
+SETUP_LOCAL_DB.md
+START_APPLICATION.md
+UPDATE_PASSWORD.md
+VALIDATION_REPORT.md
+VECTOR_ISSUES_FIXED.md
+
+# Legacy files (no longer used)
+database/schema.sql
+database/schema-vector.sql
+src/lib/supabase.ts
+
+# TypeScript
+*.tsbuildinfo
+
+# Cache directories
+.npm/
+.eslintcache
+.prettiercache
+.turbo/
+
+# Secrets and keys
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx
+secrets/
+.secrets/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# ============================================
+# Essential files to KEEP:
+# - README.md
+# - DEPLOYMENT.md
+# - CONTRIBUTING.md
+# - CUSTOMER_USER_GUIDE.md
+# ============================================
